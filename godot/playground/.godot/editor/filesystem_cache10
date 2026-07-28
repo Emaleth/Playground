@@ -1,0 +1,22 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1785254551
+clipmap.tscn::PackedScene::3093479245348850289::1785195219::0::1::::<><><>0<>0<><>::uid://x0qpjensqvrp::::res://test_ground/Clipmap.blend
+Height Map EXR.exr::Image::4406258018667867085::1765821619::1785195204::1::::<><><>0<>0<>75aef0348a80860869c2f3659c56bf2d<>res://.godot/imported/Height Map EXR.exr-de844e115e4e32a6aa44c63edbb34e17.image::
+heightmap.bmp::Image::5988126201323960261::1765821619::1785195204::1::::<><><>0<>0<>1a11d7a152f553cbeaea07fa36b0e952<>res://.godot/imported/heightmap.bmp-fa736de6566ab93998b5b5581088955d.image::
+Heightmap.png::Image::6797993332528875200::1765821619::1785195204::1::::<><><>0<>0<>9be440e59903fd711c38f46c30acab69<>res://.godot/imported/Heightmap.png-7df5dce284488f99850100d79203e535.image::
+icon.svg::CompressedTexture2D::216979481385334304::1785107734::1785195204::1::::<><><>0<>0<>62371c3b8271b9fd78026c12f85c161e<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+terrain.gd::GDScript::3123113251573842877::1785195006::0::1::::<>StaticBody3D<><>0<>1<><>::
+terrain.gdshader::Shader::8187337193241247539::1765821619::0::1::::<><><>0<>0<><>::
+terrain.tscn::PackedScene::4179988567927693489::1785195573::0::1::::<><><>0<>0<><>::uid://bkq4hpebjyu82::::res://terrain.gd<>uid://b31ooqh3xs7w8::::res://Height Map EXR.exr<>uid://bfnfbjrklwtoc::::res://test_ground/terrain.gdshader<>uid://besatkhtvenrm::::res://test_ground/Mud.JPG<>uid://bai4gd4gyeldo::::res://test_ground/Dirt.JPG<>uid://dm30yv6lgcen6::::res://test_ground/Grass2.JPG<>uid://du4emncanhqbr::::res://test_ground/LeafyGround.JPG<>uid://bj6djjk6jv21p::::res://test_ground/Stone1.JPG
+::res://test_ground/::1785254516
+CliffRock2.JPG::CompressedTexture2D::591412789225145532::1216726874::1785195204::1::::<><><>0<>0<>6d3a90d4a3b61b2074221e7d6aa47068<>res://.godot/imported/CliffRock2.JPG-83d52f84ab3d98e58e71c5cf43f17d1a.s3tc.ctex::
+Clipmap2.blend::PackedScene::4311799269857092588::1785254516::1785254573::1::::<><><>0<>0<>e1b21e8660e694588a41d484c0fd7417<>res://.godot/imported/Clipmap2.blend-18cf9c155355c4205af4d8131961cac3.scn::
+Clipmap.blend::PackedScene::1666951585823813349::1785195541::1785195554::1::::<><><>0<>0<>097b314149eb6f3fe1ef965ce82478a4<>res://.godot/imported/Clipmap.blend-12d4ef62525118f330bbddd3d80a1f2f.scn::
+Dirt.JPG::CompressedTexture2D::2404707415953469248::1217766018::1785195205::1::::<><><>0<>0<>b81d9bb3f91dfaec02fdc28ec0617a70<>res://.godot/imported/Dirt.JPG-065c4a4d02a091ab4f01ee7ba55660fd.s3tc.ctex::
+Grass2.JPG::CompressedTexture2D::8060892687109425913::1218032334::1785195205::1::::<><><>0<>0<>6c37c01802a9530731f9c255dc47f925<>res://.godot/imported/Grass2.JPG-32e30c54da85f1b759b50ff2601557fc.s3tc.ctex::
+Grass.JPG::CompressedTexture2D::7738828731952130995::1216480898::1785195205::1::::<><><>0<>0<>b69a6bd7e480550cd13170c8dcdf9e02<>res://.godot/imported/Grass.JPG-75e4c6bc56ab4b16824cb83bc080b6b8.s3tc.ctex::
+GrassSparse.JPG::CompressedTexture2D::6107862422931450076::1216480914::1785195206::1::::<><><>0<>0<>23b0cacd193609fdb124335a32395101<>res://.godot/imported/GrassSparse.JPG-d249d9d21cc9b6482209bb0db4735928.ctex::
+LeafyGround.JPG::CompressedTexture2D::8623170862116435707::1216477454::1785195206::1::::<><><>0<>0<>3ebee12499e89d7e11d8f46d92fbb864<>res://.godot/imported/LeafyGround.JPG-c91a8d4fc79b8112328ce4082068e8e1.s3tc.ctex::
+Mud.JPG::CompressedTexture2D::2704369324841140882::1218201912::1785195206::1::::<><><>0<>0<>cbd5f3b5cf0c5c31aaaf216baf5fcdf8<>res://.godot/imported/Mud.JPG-511853ab520804881804ed26a07a1c6f.s3tc.ctex::
+Stone1.JPG::CompressedTexture2D::3082314699514267143::1216476904::1785195206::1::::<><><>0<>0<>b6ac888fcf4c3604f83552d34e1c1d06<>res://.godot/imported/Stone1.JPG-f5dced41149592ed6745c47d0c30b6f3.s3tc.ctex::
+terrain.gdshader::Shader::2764507682885544714::1785195579::0::1::::<><><>0<>0<><>::
